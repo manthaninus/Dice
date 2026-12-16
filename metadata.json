@@ -1,0 +1,6 @@
+{
+  "name": "Dice",
+  "description": "A clean, tactile single cube dice roller with smooth 3D animation and subtle haptic feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Dice</string>
+    <string name="tap_anywhere_to_roll">Tap anywhere to roll</string>
+    <string name="rolling">Rolling…</string>
+    <string name="rolled_value_format">Rolled %1$d</string>
+    <string name="dice_content_description">Six-sided cube die showing %1$d</string>
+    <string name="dice_rolling_content_description">Six-sided cube die rolling</string>
+    <string name="haptics_on_description">Haptic feedback enabled, tap to mute</string>
+    <string name="haptics_off_description">Haptic feedback muted, tap to enable</string>
+    <string name="haptics_enabled_label">Haptics</string>
+    <string name="haptics_muted_label">Muted</string>
+    <string name="roll_surface_description">Tap anywhere on the screen to roll the die</string>
+</resources>
