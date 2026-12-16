@@ -19,9 +19,8 @@ class HapticFeedbackManager(context: Context) {
     }
 
   fun performSubtleRollHaptic(view: View) {
-    val hasHardwareVibrator = vibrator?.hasVibrator() == true
-    if (hasHardwareVibrator) {
-      val activeVibrator = vibrator ?: return
+    val activeVibrator = vibrator?.takeIf { it.hasVibrator() }
+    if (activeVibrator != null) {
       if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
         activeVibrator.vibrate(VibrationEffect.createPredefined(VibrationEffect.EFFECT_TICK))
       } else if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
@@ -32,6 +31,19 @@ class HapticFeedbackManager(context: Context) {
       }
     } else {
       view.performHapticFeedback(HapticFeedbackConstants.KEYBOARD_TAP)
+    }
+  }
+
+  fun performSettleHaptic(view: View) {
+    val activeVibrator = vibrator?.takeIf { it.hasVibrator() }
+    if (activeVibrator != null) {
+      if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+        activeVibrator.vibrate(VibrationEffect.createOneShot(10L, 38))
+      } else if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+        activeVibrator.vibrate(VibrationEffect.createOneShot(10L, 38))
+      }
+    } else {
+      view.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK)
     }
   }
 }

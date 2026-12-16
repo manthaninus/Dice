@@ -46,34 +46,43 @@ private val LightColorScheme =
 @Immutable
 data class DiceColors(
   val tabletopGlow: Color,
+  val tabletopVignette: Color,
   val dieFaceBright: Color,
   val dieFaceShade: Color,
-  val dieEdgeBorder: Color,
+  val dieEdgeShade: Color,
+  val dieSpecular: Color,
   val diePipDefault: Color,
   val diePipAce: Color,
+  val diePipHighlight: Color,
   val dieShadow: Color,
 )
 
 private val LightDiceColors =
   DiceColors(
     tabletopGlow = Color(0xFFFFFFFF),
+    tabletopVignette = Color(0xFFEBE4D6),
     dieFaceBright = Color(0xFFFFFEFA),
-    dieFaceShade = Color(0xFFE7E0D3),
-    dieEdgeBorder = Color(0xFFD5CCBD),
-    diePipDefault = Color(0xFF1F2430),
+    dieFaceShade = Color(0xFFE6DFD0),
+    dieEdgeShade = Color(0xFFCEC5B4),
+    dieSpecular = Color(0xFFFFFFFF),
+    diePipDefault = Color(0xFF1D222D),
     diePipAce = Color(0xFFD94E34),
-    dieShadow = Color(0x301B202C),
+    diePipHighlight = Color(0x88FFFFFF),
+    dieShadow = Color(0x34181D29),
   )
 
 private val DarkDiceColors =
   DiceColors(
-    tabletopGlow = Color(0xFF222B3B),
-    dieFaceBright = Color(0xFFF6F2E9),
-    dieFaceShade = Color(0xFFD2CBBF),
-    dieEdgeBorder = Color(0xFFBEB6A8),
-    diePipDefault = Color(0xFF1A202B),
-    diePipAce = Color(0xFFD94E34),
-    dieShadow = Color(0x6606090F),
+    tabletopGlow = Color(0xFF232D3F),
+    tabletopVignette = Color(0xFF0C1017),
+    dieFaceBright = Color(0xFFF7F3EA),
+    dieFaceShade = Color(0xFFD1C9BA),
+    dieEdgeShade = Color(0xFFB3AA9A),
+    dieSpecular = Color(0xFFFFFDF9),
+    diePipDefault = Color(0xFF171C27),
+    diePipAce = Color(0xFFE0573C),
+    diePipHighlight = Color(0x66FFFFFF),
+    dieShadow = Color(0x7005080E),
   )
 
 val LocalDiceColors = staticCompositionLocalOf { LightDiceColors }
